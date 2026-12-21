@@ -1,0 +1,23 @@
+# Build outputs
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.lib
+*.exp
+
+# Generated dumps / temporary artifacts
+ref/combat-master-dumper/bin/
+ref/combat-master-dumper/obj/
+il2cpp_dump/
+tools/
+*.log
+*.bin
+imgui.ini
+
+# IDE
+.vs/
+.vscode/
+*.user
